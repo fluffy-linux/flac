@@ -1,4 +1,4 @@
-#!/bin/sh -e
+#!/sw/bash/bin/sh -e
 
 #  FLAC - Free Lossless Audio Codec
 #  Copyright (C) 2012-2025  Xiph.Org Foundation
